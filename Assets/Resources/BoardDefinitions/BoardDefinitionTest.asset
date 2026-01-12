@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd69352154c1242389fb91ce85a2603b, type: 3}
+  m_Name: BoardDefinitionTest
+  m_EditorClassIdentifier: Runtime::Runtime.Gameplay.BoardDefinitionScriptable
+  nodes:
+  - position: {x: 0, y: 0}
+    forward: {x: 0, y: 1}
+    nodeType: 1
+    metadata:
+    - Key: description
+      Value: Start
+  - position: {x: 1, y: 0}
+    forward: {x: 0, y: 1}
+    nodeType: 0
+    metadata: []
+  - position: {x: 1, y: 1}
+    forward: {x: -1, y: 0}
+    nodeType: 2
+    metadata:
+    - Key: points
+      Value: 50

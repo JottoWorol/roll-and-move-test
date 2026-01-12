@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<linker>
+    <!-- Preserve the entire Runtime assembly to prevent code stripping -->
+    <assembly fullname="Runtime" preserve="all"/>
+</linker>

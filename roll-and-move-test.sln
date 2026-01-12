@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Runtime", "Runtime.csproj", "{f62e328a-7637-d6dd-4826-2046211412b0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DOTween.Modules", "DOTween.Modules.csproj", "{ca4d5a0d-617d-8663-38c5-bc033b1dbffb}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Editor", "Editor.csproj", "{e1437b92-d521-66e8-99a2-05458bff7bae}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{d3e17d5e-a3ca-fc6c-fb75-1915d71d6519}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{f62e328a-7637-d6dd-4826-2046211412b0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{f62e328a-7637-d6dd-4826-2046211412b0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ca4d5a0d-617d-8663-38c5-bc033b1dbffb}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ca4d5a0d-617d-8663-38c5-bc033b1dbffb}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{e1437b92-d521-66e8-99a2-05458bff7bae}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e1437b92-d521-66e8-99a2-05458bff7bae}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{d3e17d5e-a3ca-fc6c-fb75-1915d71d6519}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{d3e17d5e-a3ca-fc6c-fb75-1915d71d6519}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

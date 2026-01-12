@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b86c1d98671f4368acdf6dfebcacef7e, type: 3}
+  m_Name: DiceSkinData
+  m_EditorClassIdentifier: Runtime::Runtime.Gameplay.Dice.DiceSkinData
+  <SkinPrefab>k__BackingField: {fileID: 5306244903691675307, guid: f71532189422841c29dc5616f3f3c7ad, type: 3}
+  <ValueRotations>k__BackingField:
+  - <DiceValue>k__BackingField: 1
+    <Rotation>k__BackingField: {x: -90, y: 0, z: 0}
+  - <DiceValue>k__BackingField: 2
+    <Rotation>k__BackingField: {x: 0, y: 0, z: 0}
+  - <DiceValue>k__BackingField: 3
+    <Rotation>k__BackingField: {x: 0, y: 0, z: -90}
+  - <DiceValue>k__BackingField: 4
+    <Rotation>k__BackingField: {x: 0, y: 0, z: 90}
+  - <DiceValue>k__BackingField: 5
+    <Rotation>k__BackingField: {x: 180, y: 0, z: 0}
+  - <DiceValue>k__BackingField: 6
+    <Rotation>k__BackingField: {x: 90, y: 0, z: 0}
